@@ -9,11 +9,11 @@ redirect_from:
 
 I am a PhD candidate in Political Science at Lund University. I am actively working towards becoming a relevant early-career researcher in the field of civil wars and political violence, highly passionate, and interested in spatial analyses and mapping the dynamics of violence during conflicts. I am particularly interested in producing policy relevant research.
 
-**Contact**
+## Contact
 
-*Email*: Margaux.dandrifosse@svet.lu.se
+**Email:** [Margaux.dandrifosse@svet.lu.se](mailto:Margaux.dandrifosse@svet.lu.se)
 
-*Linkedin*: www.linkedin.com/in/margaux-dandrifosse-53547b207
+**LinkedIn:** [Margaux Dandrifosse](https://www.linkedin.com/in/margaux-dandrifosse-53547b207/)
 
 
 
